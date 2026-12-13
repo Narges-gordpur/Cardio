@@ -196,7 +196,6 @@ The application is designed as a standalone HTML file containing its interface, 
 
 ## ⚠️ Limitations & Disclaimer
 
-- The decision tree is an entropy-based C5-style implementation, not a native IBM SPSS Modeler C5.0 export.
 - The model uses four selected predictors from the original dataset.
 - The meaning of target labels 0 and 1 must be confirmed using the dataset documentation.
 - The model has a recall of 48.41%, which indicates that a substantial proportion of positive cases were not identified in the holdout evaluation.
