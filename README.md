@@ -223,7 +223,6 @@ Made for cardiac data analysis and academic research.
 
 ### 👨‍💻 Designed & Developed By : Narges Gordpur
 
-Deep Learning · Neural Networks · Computer Vision
 
 <br/>
 
