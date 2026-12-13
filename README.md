@@ -226,6 +226,6 @@ Made for cardiac data analysis and academic research.
 
 <br/>
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen?style=for-the-badge)](https://Narges-gordpur.github.io/Cardio/)
+[![Live Demo](https://img.shields.io/badge/🚀-Live_Demo-success?style=for-the-badge)](https://narges-gordpur.github.io/Cardio/)
 
 </div>
